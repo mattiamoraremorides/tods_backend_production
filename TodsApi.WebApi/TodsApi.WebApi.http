@@ -1,0 +1,6 @@
+@TodsApi.WebApi_HostAddress = http://localhost:5259
+
+GET {{TodsApi.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
