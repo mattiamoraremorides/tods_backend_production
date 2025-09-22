@@ -321,13 +321,5 @@ ASALocalRun/
 Guardfile
 *.hgignore
 
-# Docker
-.dockerignore
-Dockerfile
-docker-compose*
-
 # Mac
 .DS_Store
-
-# Claude Code
-.claude/
